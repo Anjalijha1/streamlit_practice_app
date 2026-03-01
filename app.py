@@ -1,4 +1,4 @@
-# streamlit, plotly, matplotlib, geopandas
+# streamlit
 
 import streamlit as st
 import pandas as pd
